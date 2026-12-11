@@ -33,3 +33,11 @@ A personal collection of setup notes, configuration snippets, and hardware worka
 | :--- | :--- | :---: |
 | [**Expose Home Assistant Entities to Apple HomeKit via YAML**](https://github.com/jomud9/homeassistant_howto/blob/main/homekit_yaml.md) | Manual YAML configuration for bridging and filtering HA entities into Apple HomeKit. | 廣東話 |
 | [**Xiaomi Miot Auto Customization via YAML**](https://github.com/jomud9/homeassistant_howto/blob/main/hacs_miotauto_yaml.md) | Customizing HACS `xiaomi_miot` entity attributes and behavior using YAML (`hacs_miotauto_customizeyaml.md`). | 廣東話 |
+
+---
+
+## 📱 SMS & Messaging Integrations
+
+| *Guide* | *Description* | *Language* |
+| ----- | ----- | ----- |
+| [SMS to Telegram via Gammu SMSD](sms2tg-via-gammu-smsd.md) | Forward incoming SMS messages to Telegram using Gammu SMSD. | English |
