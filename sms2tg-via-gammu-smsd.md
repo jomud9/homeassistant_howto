@@ -1,5 +1,18 @@
 Here is a quick, end-to-end setup guide to deploy `gammu-smsd` with UTF-8 Chinese support and Telegram forwarding on a fresh Proxmox LXC container.
 
+## Disclaimer
+
+> **Use at Your Own Risk:** I take no credit and/or responsibility for the code provided in this guide, as it was generated with the assistance of Google Gemini. However, I have personally tested and verified this exact setup on my own environment:
+> * **Hypervisor:** Proxmox VE 9.2.28
+> * **Guest OS:** Debian 13 (Trixie) LXC
+> * **4G SIM Hardware:** DJI 4G Module Gen 1
+>
+> However feel free to ping me on GitHub if you run into questions or need help!
+
+
+
+---
+
 ### **0\. Create a Debian LXC in Proxmox VE**
 
 Provision a fresh Debian 12 LXC container (also compatible with Debian 13\) on Proxmox VE with low resource requirements:
